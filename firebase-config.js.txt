@@ -1,0 +1,22 @@
+// firebase-config.js
+import { initializeApp } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-app.js";
+import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-analytics.js";
+import { getDatabase } from "https://www.gstatic.com/firebasejs/11.9.1/firebase-database.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyDKt3mhtG4AyTSCQ5kU-YuiQCVHDgBCBrY",
+  authDomain: "app-store-e787c.firebaseapp.com",
+  databaseURL: "https://app-store-e787c-default-rtdb.firebaseio.com",
+  projectId: "app-store-e787c",
+  storageBucket: "app-store-e787c.firebasestorage.app",
+  messagingSenderId: "673473733960",
+  appId: "1:673473733960:web:f2d6360ad5da9e50b9bf7d",
+  measurementId: "G-KB7C63VBE2"
+};
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
+const db = getDatabase(app);
+
+// Export the initialized services
+export { app, analytics, db };
